@@ -6,11 +6,6 @@ on:
   # atraso do agendador do GitHub. Dispare com event_type "boletim-orion".
   repository_dispatch:
     types: [boletim-orion]
-  schedule:
-    # Rede de segurança. 07:30 BRT = 10:30 UTC. O agendador do GitHub é
-    # best-effort e pode atrasar horas; o job "gate" descarta execuções que
-    # caírem fora da janela de publicação (ver abaixo).
-    - cron: '30 10 * * *'
 
 permissions:
   contents: read
